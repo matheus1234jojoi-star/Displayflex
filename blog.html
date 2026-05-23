@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>display flex site</title>
+    <link rel="stylesheet" href="blog.css">
+    
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&family=Montserrat:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Herr+Von+Muellerhoff&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <div class="grid-layout-blog">
+        
+        <aside class="painel-lateral-nav">
+            <header class="cabecalho-perfil">
+                <div class="bloco-autor">
+                    <div class="avatar-circular"></div>
+                    <h2>Louie Smith</h2>
+                </div>
+                
+                <nav class="navegacao-abas">
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                    <li><a href="collection.html">Collection</a></li>
+                    <li><a href="about.html">About Me</a></li>
+                    <li><a href="my.html">My Service</a></li>
+                    <li><a href="#">Blog</a></li>
+                    <li class="aura"><a href="contact.html">Contact</a></li>
+                    </ul>
+                </nav>
+            </header>
+
+            <div class="captura-newsletter">
+                <h4>Newsletter</h4>
+                <form class="form-envio-news">
+                    <input type="email" placeholder="Enter email address" required>
+                    <button type="submit">
+                        <i class="fa-solid fa-paper-plane"></i>
+                    </button>
+                </form>
+            </div>
+        </aside>
+
+        <main class="feed-artigos-container">
+            
+            <section class="banner-cabecalho-blog">
+                <nav class="caminho-navegacao">
+                    <a href="homeindex.html">HOME</a>
+                    <span>BLOG</span>
+                </nav>
+                <h1>Blog</h1>
+            </section>
+
+            <div class="wrapper-conteudo-blog">
+                
+                <section class="lista-postagens-esquerda">
+                    
+                    <article class="cartao-postagem">
+                        <div class="capa-postagem img-post-1"></div>
+                        <div class="detalhes-postagem">
+                            <div class="metadados-post">
+                                <span><i class="fa-solid fa-calendar-days"></i> Dec 14, 2018</span>
+                                <span><i class="fa-solid fa-user"></i> Admin</span>
+                                <span><i class="fa-solid fa-comment"></i> 3</span>
+                            </div>
+                            <h2><a href="#">Why Lead Generation is Key for Business Growth</a></h2>
+                            <p>A small river named Duden flows by their place and supplies it with the necessary regelialia. It is a paradisematic country, in which roasted parts of sentences fly into your mouth.</p>
+                        </div>
+                    </article>
+
+                    <article class="cartao-postagem">
+                        <div class="capa-postagem img-post-2"></div>
+                        <div class="detalhes-postagem">
+                            <div class="metadados-post">
+                                <span><i class="fa-solid fa-calendar-days"></i> Dec 14, 2018</span>
+                                <span><i class="fa-solid fa-user"></i> Admin</span>
+                                <span><i class="fa-solid fa-comment"></i> 3</span>
+                            </div>
+                            <h2><a href="#">Why Lead Generation is Key for Business Growth</a></h2>
+                            <p>A small river named Duden flows by their place and supplies it with the necessary regelialia. It is a paradisematic country, in which roasted parts of sentences fly into your mouth.</p>
+                        </div>
+                    </article>
+
+                    <article class="cartao-postagem">
+                        <div class="capa-postagem img-post-3"></div>
+                        <div class="detalhes-postagem">
+                            <div class="metadados-post">
+                                <span><i class="fa-solid fa-calendar-days"></i> Dec 14, 2018</span>
+                                <span><i class="fa-solid fa-user"></i> Admin</span>
+                                <span><i class="fa-solid fa-comment"></i> 3</span>
+                            </div>
+                            <h2><a href="#">Why Lead Generation is Key for Business Growth</a></h2>
+                            <p>A small river named Duden flows by their place and supplies it with the necessary regelialia. It is a paradisematic country, in which roasted parts of sentences fly into your mouth.</p>
+                        </div>
+                    </article>
+
+                    <article class="cartao-postagem">
+                        <div class="capa-postagem img-post-4"></div>
+                        <div class="detalhes-postagem">
+                            <div class="metadados-post">
+                                <span><i class="fa-solid fa-calendar-days"></i> Dec 14, 2018</span>
+                                <span><i class="fa-solid fa-user"></i> Admin</span>
+                                <span><i class="fa-solid fa-comment"></i> 3</span>
+                            </div>
+                            <h2><a href="#">Why Lead Generation is Key for Business Growth</a></h2>
+                            <p>A small river named Duden flows by their place and supplies it with the necessary regelialia. It is a paradisematic country, in which roasted parts of sentences fly into your mouth.</p>
+                        </div>
+                    </article>
+
+                    <nav class="navegacao-paginas">
+                        <a href="#">&lt;</a>
+                        <a href="#" class="pagina-atual">1</a>
+                        <a href="#">2</a>
+                        <a href="#">3</a>
+                        <a href="#">4</a>
+                        <a href="#">5</a>
+                        <a href="#">&gt;</a>
+                    </nav>
+
+                </section>
+
+                <aside class="sidebar-conteudo-direita">
+                    
+                    <div class="widget-busca">
+                        <form class="form-pesquisa">
+                            <input type="text" placeholder="Type a keyword and hit enter">
+                            <button type="submit"><i class="fa-solid fa-magnifying-glass"></i></button>
+                        </form>
+                    </div>
+
+                    <div class="widget-categorias">
+                        <h3>Categories</h3>
+                        <ul>
+                            <li><a href="#">Fashion <span>(6)</span></a></li>
+                            <li><a href="#">Technology <span>(8)</span></a></li>
+                            <li><a href="#">Travel <span>(2)</span></a></li>
+                            <li><a href="#">Food <span>(2)</span></a></li>
+                            <li><a href="#">Photography <span>(2)</span></a></li>
+                        </ul>
+                    </div>
+
+                    <div class="widget-populares">
+                        <h3>Popular Articles</h3>
+                        
+                        <div class="item-popular">
+                            <div class="miniatura-popular thumb-pop-1"></div>
+                            <div class="info-popular">
+                                <a href="#">Why Lead Generation is Key for Business Growth</a>
+                                <span><i class="fa-solid fa-calendar-days"></i> Dec 14, 2018 · <i class="fa-solid fa-user"></i> Admin</span>
+                            </div>
+                        </div>
+
+                        <div class="item-popular">
+                            <div class="miniatura-popular thumb-pop-2"></div>
+                            <div class="info-popular">
+                                <a href="#">Why Lead Generation is Key for Business Growth</a>
+                                <span><i class="fa-solid fa-calendar-days"></i> Dec 14, 2018 · <i class="fa-solid fa-user"></i> Admin</span>
+                            </div>
+                        </div>
+
+                        <div class="item-popular">
+                            <div class="miniatura-popular thumb-pop-3"></div>
+                            <div class="info-popular">
+                                <a href="#">Why Lead Generation is Key for Business Growth</a>
+                                <span><i class="fa-solid fa-calendar-days"></i> Dec 14, 2018 · <i class="fa-solid fa-user"></i> Admin</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="widget-tagcloud">
+                        <h3>Tag Cloud</h3>
+                        <div class="grupo-tags">
+                            <a href="#">Animals</a>
+                            <a href="#">Human</a>
+                            <a href="#">People</a>
+                            <a href="#">Cat</a>
+                            <a href="#">Dog</a>
+                            <a href="#">Nature</a>
+                            <a href="#">Leaves</a>
+                            <a href="#">Trees</a>
+                        </div>
+                    </div>
+
+                    <div class="widget-newsletter-interna">
+                        <h3>Newsletter</h3>
+                        <p>Far far away, behind the word mountains, far from the countries Vokalia and Consonantia, there live the blind texts.</p>
+                        <form class="form-news-interna">
+                            <input type="email" placeholder="Enter email address" required>
+                            <button type="submit">Subscribe</button>
+                        </form>
+                    </div>
+
+                </aside>
+
+            </div>
+
+            <footer class="rodape-inferior-blog">
+                <div class="alinhamento-rodape">
+                    
+                    <section class="coluna-rodape">
+                        <h3>RECENT PHOTOS</h3>
+                        <div class="mosaico-thumbs">
+                            <a class="miniatura-foto fit-1" href="#"></a>
+                            <a class="miniatura-foto fit-2" href="#"></a>
+                            <a class="miniatura-foto fit-3" href="#"></a>
+                            <a class="miniatura-foto fit-4" href="#"></a>
+                            <a class="miniatura-foto fit-5" href="#"></a>
+                            <a class="miniatura-foto fit-6" href="#"></a>
+                        </div>
+                    </section>
+
+                    <section class="coluna-rodape">
+                        <h3>ARCHIVES</h3>
+                        <ul class="lista-historico">
+                            <li><span>November 2018</span> <span>(105)</span></li>
+                            <li><span>October 2018</span> <span>(212)</span></li>
+                            <li><span>September 2018</span> <span>(150)</span></li>
+                            <li><span>August 2018</span> <span>(100)</span></li>
+                            <li><span>July 2018</span> <span>(200)</span></li>
+                        </ul>
+                    </section>
+
+                    <section class="coluna-rodape">
+                        <h3>HAVE A QUESTIONS?</h3>
+                        <div class="bloco-contatos">
+                            <div class="linha-contato">
+                                <i class="fa-solid fa-location-dot"></i>
+                                <p>203 Fake St. Mountain View, San Francisco, California, USA</p>
+                            </div>
+                            <div class="linha-contato">
+                                <i class="fa-solid fa-phone"></i>
+                                <p>+2 392 3929 210</p>
+                            </div>
+                            <div class="linha-contato">
+                                <i class="fa-solid fa-envelope"></i>
+                                <p>info@yourdomain.com</p>
+                            </div>
+                        </div>
+                    </section>
+
+                    <div class="direitos-autorais-finais">
+                        <p>Copyright ©2026 All rights reserved | This template is made with ♥ by Colorlib</p>
+                    </div>
+
+                </div>
+            </footer>
+
+        </main>
+    </div>
+
+</body>
+</html>

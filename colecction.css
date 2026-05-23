@@ -1,0 +1,324 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Poppins", sans-serif;
+}
+
+body {
+    background: #f8f8f8; 
+}
+
+
+.layout-container-collection {
+    display: flex;
+    min-height: 100vh;
+}
+
+
+.menu-lateral-navegacao {
+    font-family: 'Poppins', sans-serif;
+    background-color: #f0f0f0;
+    position: sticky;
+    top: 0;
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    padding: 40px;
+    width: 43vh;
+    z-index: 10;
+}
+
+.topo-perfil-lateral {
+    font-family: 'Montserrat', Arial, sans-serif;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.cartao-identidade {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 15px;
+}
+
+.foto-perfil-circular {
+    width: 170px;
+    height: 170px;
+    border-radius: 50%;
+    background-image: url("https://preview.colorlib.com/theme/louie/images/author.jpg");
+    background-size: cover;
+    background-position: center;
+}
+
+.cartao-identidade h2 {
+    font-size: 22px;
+    font-weight: 700;
+    color: #000;
+}
+
+
+.links-navegacao-abas ul {
+    margin-top: 45px;
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+  
+.links-navegacao-abas a {
+    text-decoration: none;
+    font-size: 16px;
+    font-weight: 600;
+    color: #555;
+    display: flex;
+    justify-content: space-around;
+    height: 40px;
+}
+  
+.aba-ativa a {
+    color: #000000;
+    text-decoration: underline;
+}
+  
+
+.bloco-inscricao-news {
+    text-align: center;
+    width: 100%;
+}
+  
+.bloco-inscricao-news h4 {
+    font-size: 16px;
+    font-weight: 700;
+    margin-bottom: 40px;
+    color: #000;
+}
+  
+.formulario-newsletter {
+    font-family: 'Montserrat', Arial, sans-serif;
+    width: 100%;
+    display: flex;
+}
+  
+.formulario-newsletter input {
+    font-family: 'Montserrat', Arial, sans-serif;
+    width: 75%;
+    padding: 15px;
+    border: 1px solid #e0e0e0;
+    outline: none;
+    font-size: 13px;
+}
+  
+.formulario-newsletter button {
+    width: 45px;
+    border: 1px solid #e0e0e0;
+    border-left: transparent;
+    outline: none;
+    background: white;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+  
+.formulario-newsletter button i {
+    color: #888;
+}
+
+
+.painel-exibicao-fotos {
+    flex: 1;
+    background: #f8f8f8;
+    display: flex;
+    flex-direction: column;
+}
+
+
+.grade-mosaico-galeria {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: flex-start;
+}
+
+.item-foto {
+    width: 33.33%;
+    height: 340px;
+    background-size: cover;
+    background-position: center;
+    cursor: pointer;
+    transition: 0.3s;
+    display: flex;
+}
+
+
+.mascara-overlay {
+    width: 100%;
+    height: 100%;
+    background: rgba(0,0,0,0.45);
+    opacity: 0;
+    transition: 0.3s;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+    padding: 25px;
+}
+
+.mascara-overlay h3 {
+    font-size: 18px;
+    font-weight: 500;
+    color: white;
+}
+
+.mascara-overlay span {
+    margin-top: 8px;
+    font-size: 12px;
+    font-weight: 500;
+    color: rgba(255,255,255,0.8);
+    letter-spacing: 2px;
+    text-transform: uppercase;
+}
+
+.item-foto:hover .mascara-overlay {
+    opacity: 1;
+}
+
+.item-foto:hover {
+    filter: brightness(90%);
+}
+
+
+.img1  { background-image: url("https://preview.colorlib.com/theme/louie/images/image_1.jpg"); }
+.img2  { background-image: url("image_2.jpg\ \(1\).jpeg"); }
+.img3  { background-image: url("image_3.jpg\ \(1\).jpeg"); }
+.img4  { background-image: url("image_4.jpg\ \(1\).jpeg"); }
+.img5  { background-image: url("image_5.jpg\ \(1\).jpeg"); }
+.img6  { background-image: url("image_6.jpg\ \(1\).jpeg"); }
+.img7  { background-image: url("image_7.jpg\ \(1\).jpeg"); }
+.img8  { background-image: url("image_8.jpg\ \(1\).jpeg"); }
+.img9  { background-image: url("image_9.jpg\ \(1\).jpeg"); }
+.img10 { background-image: url("image_10.jpg\ \(1\).jpeg"); }
+.img11 { background-image: url("image_11.jpg\ \(2\).jpeg"); }
+.img12 { background-image: url("image_12.jpg\ \(2\).jpeg"); }
+
+
+.rodape-secao-inferior {
+    background: #222;
+    color: white;
+    padding: 90px 0 40px 0;
+}
+
+.alinhamento-conteudo-rodape {
+    width: 75%;
+    margin: auto;
+    display: flex;
+    justify-content: space-between;
+    gap: 60px;
+    flex-wrap: wrap;
+}
+
+.coluna-rodape-bloco {
+    flex: 1;
+}
+
+.coluna-rodape-bloco h3 {
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 3px;
+    margin-bottom: 35px;
+}
+
+
+.mosaico-miniaturas {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    width: calc(75px * 3 + 12px * 2);
+}
+
+.miniatura-link {
+    width: 75px;
+    height: 75px;
+    background-size: cover;
+    background-position: center;
+    display: block;
+}
+
+.thumb1 { background-image: url("https://preview.colorlib.com/theme/louie/images/image_1.jpg"); }
+.thumb2 { background-image: url("image_2.jpg\ \(1\).jpeg"); }
+.thumb3 { background-image: url("image_3.jpg\ \(1\).jpeg") }
+.thumb4 { background-image: url("image_4.jpg\ \(1\).jpeg"); }
+.thumb5 { background-image: url("image_5.jpg\ \(1\).jpeg"); }
+.thumb6 { background-image: url("image_6.jpg\ \(1\).jpeg"); }
+
+
+.lista-arquivos-historico {
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+}
+
+.lista-arquivos-historico li {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 14px 0;
+    border-bottom: 1px solid rgba(255,255,255,0.15);
+    font-size: 14px;
+    color: #bbb;
+}
+
+.lista-arquivos-historico li span:last-child {
+    color: white;
+}
+
+
+.grupo-informacoes-contato {
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+}
+
+.item-contato-linha {
+    display: flex;
+    flex-direction: row;
+    align-items: flex-start;
+    gap: 15px;
+}
+
+.item-contato-linha i {
+    font-size: 14px;
+    color: white;
+    margin-top: 4px;
+    flex-shrink: 0;
+}
+
+.item-contato-linha p {
+    font-size: 14px;
+    color: #bbb;
+    line-height: 1.6;
+}
+
+.texto-direitos-copyright {
+    width: 100%;
+    margin-top: 60px;
+    font-size: 13px;
+    color: #888;
+}
+
+
+@media(max-width: 1000px) {
+    .item-foto {
+        width: 50%;
+        height: 300px;
+    }
+}
+
+@media(max-width: 650px) {
+    .item-foto {
+        width: 100%;
+        height: 280px;
+    }
+}

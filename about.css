@@ -1,0 +1,430 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Poppins", sans-serif;
+}
+
+body {
+    background: #f8f8f8; 
+}
+
+
+.container-geral {
+    display: flex;
+    min-height: 100vh;
+}
+
+
+.menu-lateral {
+    font-family: 'Poppins', sans-serif;
+    background-color: #f0f0f0;
+    position: sticky;
+    top: 0;
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    padding: 40px;
+    width: 43vh;
+    z-index: 10;
+}
+
+.topo-lateral {
+    font-family: 'Montserrat', Arial, sans-serif;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.card-perfil {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 15px;
+}
+
+.foto-perfil {
+    width: 170px;
+    height: 170px;
+    border-radius: 50%;
+    background-image: url("https://preview.colorlib.com/theme/louie/images/author.jpg");
+    background-size: cover;
+    background-position: center;
+}
+
+.card-perfil h2 {
+    font-size: 22px;
+    font-weight: 700;
+    color: #000;
+}
+
+
+.links-navegacao ul {
+    margin-top: 45px;
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+  
+.links-navegacao a {
+    text-decoration: none;
+    font-size: 16px;
+    font-weight: 600;
+    color: #555;
+    display: flex;
+    justify-content: space-around;
+    height: 40px;
+}
+  
+.pagina-corrente a {
+    color: #000000;
+    text-decoration: underline;
+}
+  
+
+.bloco-newsletter {
+    text-align: center;
+    width: 100%;
+}
+  
+.bloco-newsletter h4 {
+    font-size: 16px;
+    font-weight: 700;
+    margin-bottom: 40px;
+    color: #000;
+}
+  
+.form-cadastro {
+    font-family: 'Montserrat', Arial, sans-serif;
+    width: 100%;
+    display: flex;
+}
+  
+.form-cadastro input {
+    font-family: 'Montserrat', Arial, sans-serif;
+    width: 75%;
+    padding: 15px;
+    border: 1px solid #e0e0e0;
+    outline: none;
+    font-size: 13px;
+}
+  
+.form-cadastro button {
+    width: 45px;
+    border: 1px solid #e0e0e0;
+    border-left: transparent;
+    outline: none;
+    background: white;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+  
+.form-cadastro button i {
+    color: #888;
+}
+
+
+.conteudo-central {
+    flex: 1;
+    background: #f8f8f8;
+}
+
+
+.perfil-sobre {
+    display: flex;
+    height: 100vh;
+}
+
+.imagem-destaque {
+    height: 90vh;
+    max-width: 73vh;
+    flex: 2.2;
+    background-image: url("https://preview.colorlib.com/theme/louie/images/author.jpg");
+    background-size: cover;
+    background-position: center;
+    bottom: 0;
+}
+
+.painel-biografia {
+    flex: 1;
+    background: #f8f8f8;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 80px 60px;
+}
+
+.texto-biografia {
+    width: 100%;
+    position: relative;
+}
+
+.sub-introducao {
+    font-family: 'Montserrat', Arial, sans-serif;
+    font-size: 14px;
+    color: #888;
+    font-weight: 500;
+}
+
+.texto-biografia .fundo-marca {
+    position: absolute;
+    top: -60px;
+    left: -10px;
+    font-size: 95px;
+    font-weight: 800;
+    color: rgba(0,0,0,0.06);
+    z-index: 0;
+}
+
+.titulo-apresentacao {
+    margin-top: 20px;
+    font-size: 32px;
+    font-weight: 700;
+    color: #000;
+    line-height: 1.3;
+    position: relative;
+    z-index: 2;
+}
+
+.texto-biografia p {
+    margin-top: 25px;
+    font-size: 14px;
+    line-height: 1.8;
+    color: #777;
+    max-width: 450px;
+}
+
+.rubrica-assinatura {
+    font-family: "Herr Von Muellerhoff", cursive;
+    margin-top: 25px;
+    font-size: 45px;
+    font-weight: 400;
+    color: #000;
+}
+
+
+.icones-redes {
+    display: flex;
+    flex-direction: row;
+    gap: 10px;
+    margin-top: 25px;
+}
+
+.icones-redes a {
+    width: 45px;
+    height: 45px;
+    border-radius: 50%;
+    background: white;
+    border: 1px solid #e5e5e5;
+    display: flex;
+    align-items: center;   
+    justify-content: center;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.icones-redes a i {
+    color: #000;
+    font-size: 15px;
+    display: flex;
+    flex-direction: row;
+}
+
+
+.paineis-estatisticas {
+    background: #222;
+    padding: 70px 0;
+    display: flex;
+    justify-content: center;
+    gap: 50px;
+}
+
+.box-indicador {
+    display: flex;
+    align-items: center;
+    gap: 18px;
+}
+
+.box-indicador h2 {
+    font-size: 38px;
+    font-weight: 600;
+    color: #c8a97e;
+}
+
+.box-indicador p {
+    font-size: 14px;
+    font-weight: 500;
+    color: rgba(255,255,255,0.8);
+    line-height: 1.4;
+}
+
+/* Grade do Instagram */
+.feed-instagram {
+    background: #fff;
+    padding: 90px 0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.feed-instagram h2 {
+    font-size: 12px;
+    letter-spacing: 3px;
+    font-weight: 700;
+    color: #000;
+    margin-bottom: 45px;
+}
+
+.grade-fotos-insta {
+    width: 75%;
+    display: flex;
+    justify-content: center;
+}
+
+.bloco-insta {
+    flex: 1;
+    height: 160px;
+    background-size: cover;
+    background-position: center;
+    transition: 0.3s;
+}
+
+.bloco-insta:hover {
+    filter: brightness(70%);
+}
+
+.img-insta-1 { background-image: url("https://preview.colorlib.com/theme/louie/images/image_1.jpg"); }
+.img-insta-2 { background-image: url("image_2.jpg\ \(1\).jpeg"); }
+.img-insta-3 { background-image: url("image_3.jpg\ \(1\).jpeg"); }
+.img-insta-4 { background-image: url("image_4.jpg\ \(1\).jpeg"); }
+.img-insta-5 { background-image: url("image_5.jpg\ \(1\).jpeg"); }
+
+
+.rodape-inferior {
+    background: #222;
+    color: white;
+    padding: 90px 0 40px 0;
+}
+
+.alinhamento-rodape {
+    width: 75%;
+    margin: auto;
+    display: flex;
+    justify-content: space-between;
+    gap: 60px;
+    flex-wrap: wrap;
+}
+
+.coluna-rodape {
+    flex: 1;
+}
+
+.coluna-rodape h3 {
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 3px;
+    margin-bottom: 35px;
+}
+
+.mosaico-thumbs {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    width: calc(75px * 3 + 12px * 2);
+}
+
+.miniatura {
+    width: 75px;
+    height: 75px;
+    background-size: cover;
+    background-position: center;
+    display: block;
+}
+
+.thumb-1 { background-image: url("https://preview.colorlib.com/theme/louie/images/image_1.jpg"); }
+.thumb-2 { background-image: url("image_2.jpg\ \(1\).jpeg"); }
+.thumb-3 { background-image: url("image_3.jpg\ \(1\).jpeg"); }
+.thumb-4 { background-image: url("image_4.jpg\ \(1\).jpeg"); }
+.thumb-5 { background-image: url("image_5.jpg\ \(1\).jpeg"); }
+.thumb-6 { background-image: url("image_6.jpg\ \(1\).jpeg"); }
+
+
+.lista-historico {
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+}
+
+.lista-historico li {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 14px 0;
+    border-bottom: 1px solid rgba(255,255,255,0.15);
+    font-size: 14px;
+    color: #bbb;
+}
+
+.lista-historico li span:last-child {
+    color: white;
+}
+
+
+.bloco-contatos {
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+}
+
+.linha-contato {
+    display: flex;
+    flex-direction: row;
+    align-items: flex-start;
+    gap: 15px;
+}
+
+.linha-contato i {
+    font-size: 14px;
+    color: white;
+    margin-top: 4px;
+    flex-shrink: 0;
+}
+
+.linha-contato p {
+    font-size: 14px;
+    color: #bbb;
+    line-height: 1.6;
+}
+
+.direitos-reservados {
+    width: 100%;
+    margin-top: 60px;
+    font-size: 13px;
+    color: #888;
+}
+
+
+@media(max-width: 1000px){
+    .perfil-sobre {
+        flex-direction: column;
+        height: auto;
+    }
+
+    .imagem-destaque {
+        height: 420px;
+    }
+
+    .painel-biografia {
+        padding: 50px 30px;
+    }
+
+    .paineis-estatisticas {
+        flex-direction: column;
+        gap: 40px;
+    }
+}

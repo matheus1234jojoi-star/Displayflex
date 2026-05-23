@@ -1,0 +1,339 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Poppins", sans-serif;
+}
+
+body {
+    background: #f8f8f8; 
+}
+
+.espaco1 {
+    display: flex;
+    min-height: 100vh;
+}
+
+
+.barralateral {
+    background-color: #f0f0f0;
+    position: sticky;
+    top: 0;
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    padding: 40px;
+    min-width: 43vh;
+    width: 43vh;
+    z-index: 10;
+}
+
+.topobarralateral {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.louie {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 15px;
+}
+
+.imagemlouie {
+    width: 170px;
+    height: 170px;
+    border-radius: 50%;
+    background-image: url("https://preview.colorlib.com/theme/louie/images/author.jpg");
+    background-size: cover;
+    background-position: center;
+}
+
+.louie h2 {
+    font-size: 22px;
+    font-weight: 700;
+    color: #000;
+}
+
+.home {
+    margin-top: 45px;
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+  
+.home a {
+    text-decoration: none;
+    font-size: 16px;
+    font-weight: 600;
+    color: #555;
+    display: flex;
+    justify-content: space-around;
+    height: 40px;
+}
+  
+.gomes a {
+    color: #000000;
+    text-decoration: underline;
+}
+
+
+.caixatxt {
+    text-align: center;
+    width: 100%;
+}
+  
+.caixatxt h4 {
+    font-size: 16px;
+    font-weight: 700;
+    margin-bottom: 40px;
+    color: #000;
+}
+  
+.Newsletter {
+    width: 100%;
+    display: flex;
+}
+  
+.Newsletter input {
+    width: 75%;
+    padding: 15px;
+    border: 1px solid #e0e0e0;
+    outline: none;
+    font-size: 13px;
+}
+  
+.Newsletter button {
+    width: 45px;
+    border: 1px solid #e0e0e0;
+    border-left: transparent;
+    outline: none;
+    background: white;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+  
+.Newsletter button i {
+    color: #888;
+}
+
+.menu {
+    flex: 1;
+    background: #f8f8f8;
+}
+
+
+.topo-contact {
+    background-color: #c8a97e;
+    padding: 60px 80px;
+}
+
+.breadcrumb {
+    font-size: 12px;
+    letter-spacing: 2px;
+    margin-bottom: 15px;
+}
+
+.breadcrumb a {
+    text-decoration: none;
+    color: #555;
+    margin-right: 10px;
+}
+
+.breadcrumb span {
+    font-weight: 700;
+    color: #000;
+}
+
+.topo-contact h1 {
+    font-size: 42px;
+    font-weight: 800;
+    color: #000;
+}
+
+
+.conteudo-contact {
+    padding: 70px 80px;
+    background: #fff;
+}
+
+.bloco-contact h2 {
+    font-size: 24px;
+    font-weight: 700;
+    color: #000;
+    margin-bottom: 35px;
+}
+
+
+.container-flex-contact {
+    display: flex;
+    flex-direction: column;
+}
+
+.cartoes-info {
+    display: flex;
+    gap: 20px;
+    margin-bottom: 50px;
+    order: 1; 
+}
+
+.cartao {
+    flex: 1;
+    border: 1px solid #e0e0e0;
+    padding: 30px 25px;
+    font-size: 14px;
+    color: #555;
+    line-height: 1.7;
+}
+
+.formulario {
+    order: 2; 
+}
+
+.formulario form {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    max-width: 550px;
+}
+
+.formulario input,
+.formulario textarea {
+    width: 100%;
+    padding: 15px;
+    border: 1px solid #e0e0e0;
+    outline: none;
+    font-size: 14px;
+    font-family: "Poppins", sans-serif;
+    color: #555;
+}
+
+.formulario textarea {
+    height: 160px;
+    resize: none;
+}
+
+.formulario button {
+    width: fit-content;
+    padding: 15px 35px;
+    background: #c8a97e;
+    color: #fff;
+    border: none;
+    font-size: 14px;
+    font-weight: 600;
+    font-family: "Poppins", sans-serif;
+    cursor: pointer;
+}
+
+
+.footer {
+  background: #222;
+  color: white;
+  padding: 90px 0 40px 0;
+}
+
+.footer2 {
+  width: 75%;
+  margin: auto;
+  display: flex;
+  justify-content: space-between;
+  gap: 60px;
+}
+
+.footer-fotos {
+  flex: 1;
+}
+
+.footer-fotos h3 {
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 3px;
+  margin-bottom: 35px;
+}
+
+
+.fotos {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  width: calc(75px * 3 + 12px * 2);
+}
+
+.foto1, .foto2, .foto3, .foto4, .foto5, .foto6 {
+  width: 75px;
+  height: 75px;
+  background-size: cover;
+  background-position: center;
+  display: block;
+}
+
+.foto1 { background-image: url("https://preview.colorlib.com/theme/louie/images/image_1.jpg"); }
+.foto2 { background-image: url("image_2.jpg\ \(1\).jpeg"); }
+.foto3 { background-image: url("image_3.jpg\ \(1\).jpeg"); }
+.foto4 { background-image: url("image_4.jpg\ \(1\).jpeg"); }
+.foto5 { background-image: url("image_5.jpg\ \(1\).jpeg"); }
+.foto6 { background-image: url("image_6.jpg\ \(1\).jpeg"); }
+
+
+.archives {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+}
+
+.archives li {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 14px 0;
+  border-bottom: 1px solid rgba(255,255,255,0.15);
+  font-size: 14px;
+  color: #bbb;
+}
+
+.archives li span:last-child {
+  color: white;
+}
+
+
+.contato {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+  font-style: normal;
+}
+
+.info {
+  display: flex;
+  flex-direction: row;
+  align-items: flex-start;
+  gap: 15px;
+}
+
+.info i {
+  font-size: 14px;
+  color: white;
+  margin-top: 4px;
+  flex-shrink: 0;
+}
+
+.info p {
+  font-size: 14px;
+  color: #bbb;
+  line-height: 1.6;
+}
+
+
+.copyright {
+  width: 75%;
+  margin: auto;
+  margin-top: 60px;
+  font-size: 13px;
+  color: #888;
+}
